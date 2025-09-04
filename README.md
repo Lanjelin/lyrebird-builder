@@ -6,7 +6,7 @@ This Dockerized Lyrebird Client Builder allows you to build **static** binaries 
 
 * Optional **UPX compression** for smaller binary size.
 * Uses **static Go build** (`CGO_ENABLED=0`) to ensure binaries have no external dependencies.
-* Allows fetching a specific **tag** of the Snowflake repository.
+* Allows fetching a specific **tag** of the Lyrebird repository.
 
 ---
 
